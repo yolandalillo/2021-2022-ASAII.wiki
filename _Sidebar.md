@@ -1,5 +1,5 @@
 [Página principal](https://github.com/yolandalillo/2021-2022-ASAII)
-# LABORATORIO
+# Laboratorio
 * [P1-L1: RARs](https://github.com/yolandalillo/2021-2022-ASAII/L1)
 * [P1-L2: Ensamblador](https://github.com/yolandalillo/2021-2022-ASAII/L2)
 * [P1-L3: Variables](https://github.com/yolandalillo/2021-2022-ASAII/L3)
@@ -13,7 +13,7 @@
 * P4-L11
 * P5-L12
 
-# TEORÍA
+# Teoría
 * [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/S03)
 * [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/S04)
 * [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/S05)
