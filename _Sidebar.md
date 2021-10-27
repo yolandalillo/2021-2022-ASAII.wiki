@@ -1,4 +1,27 @@
 [Página principal](https://github.com/yolandalillo/2020-2021-ASAII)
 # LABORATORIO
+* Práctica 1: Simulador RARs
+  * [L1: RARs](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/L1)
+  * [L2: Ensamblador](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/L2)
+  * [L3: Variables](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/L3)
+* Práctica 2: Entrada/salida mapeada en memoria
+  * [L4: Entrada/salida mapeada](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/L4)
+  * [L5: Llamadas al sistema](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/L5)
+  * [L6: Cadenas de caracteres](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/L6)
+* Práctica 3: Bucles y saltos condicionales
+* Práctica 4: Subrutinas
+* Práctica 5: Memoria dinámica
 
 # TEORÍA
+* Tema 1: Abstracciones y tecnología
+  * S1: Introducción a los computadores
+  * S2: Computadores y Rendimiento (I)
+  * [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/S03)
+* Tema 2: Diseño de un repertorio de instrucciones
+  * [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/S04)
+  * [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/S05)
+* Tema 3: El Procesador
+  * [S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/S06)
+  * [S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2020-2021-LTAW-ASAII/S7b)
+  * S6: Procesador NanoRISC-V Monociclo
+  * S7: Procesador NanoRISC-V Multiciclo
