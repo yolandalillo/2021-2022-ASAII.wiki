@@ -1,11 +1,11 @@
 [Página principal](https://github.com/yolandalillo/2021-2022-ASAII)
 # Laboratorio
-* [P1-L1: RARs](https://github.com/yolandalillo/2021-2022-ASAII/L1)
-* [P1-L2: Ensamblador](https://github.com/yolandalillo/2021-2022-ASAII/L2)
-* [P1-L3: Variables](https://github.com/yolandalillo/2021-2022-ASAII/L3)
-* [P2-L4: Entrada/salida mapeada](https://github.com/yolandalillo/2021-2022-ASAII/L4)
-* [P2-L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/L5)
-* [P2-L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/L6)
+* [P1-L1: RARs](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L1)
+* [P1-L2: Ensamblador](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L2)
+* [P1-L3: Variables](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L3)
+* [P2-L4: Entrada/salida mapeada](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L4)
+* [P2-L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L5)
+* [P2-L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L6)
 * P3-L7: Bucles y saltos condicionales
 * P3-L8: Cadenas II
 * P4-L9: Subrutinas. Nivel 1
@@ -14,10 +14,10 @@
 * P5-L12: Memoria dinámica
 
 # Teoría
-* [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/S03)
-* [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/S04)
-* [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/S05)
-* [S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/S06)
-* [S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/S7b)
+* [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S03)
+* [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S04)
+* [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
+* [S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
+* [S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
 * S6: Procesador NanoRISC-V Monociclo
 * S7: Procesador NanoRISC-V Multiciclo
