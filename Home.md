@@ -3,13 +3,13 @@ Welcome to the 2021-2022-ASAII wiki!
 [Página principal](https://github.com/yolandalillo/2021-2022-ASAII)
 # LABORATORIO
 * Práctica 1: Simulador RARs
-  * [L1: RARs](https://github.com/yolandalillo/2021-2022-ASAII/L1)
-  * [L2: Ensamblador](https://github.com/yolandalillo/2021-2022-ASAII/L2)
-  * [L3: Variables](https://github.com/yolandalillo/2021-2022-ASAII/L3)
+  * [L1: RARs](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L1)
+  * [L2: Ensamblador](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L2)
+  * [L3: Variables](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L3)
 * Práctica 2: Entrada/salida mapeada en memoria
-  * [L4: Entrada/salida mapeada](https://github.com/yolandalillo/2021-2022-ASAII/L4)
-  * [L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/L5)
-  * [L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/L6)
+  * [L4: Entrada/salida mapeada](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L4)
+  * [L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L5)
+  * [L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L6)
 * Práctica 3: Bucles y saltos condicionales
   * L7: Bucles y saltos condicionales
   * L8: Cadenas II
