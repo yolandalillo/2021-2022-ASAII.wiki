@@ -6,12 +6,12 @@
 * [P2-L4: Entrada/salida mapeada](https://github.com/yolandalillo/2021-2022-ASAII/L4)
 * [P2-L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/L5)
 * [P2-L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/L6)
-* P3-L7
-* P3-L8
-* P4-L9
-* P4-L10
-* P4-L11
-* P5-L12
+* P3-L7: Bucles y saltos condicionales
+* P3-L8: Cadenas II
+* P4-L9: Subrutinas. Nivel 1
+* P4-L10: Pila. Multinivel
+* P4-L11: Recursividad
+* P5-L12: Memoria dinámica
 
 # Teoría
 * [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/S03)
