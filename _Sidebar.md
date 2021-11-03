@@ -20,7 +20,7 @@
 * [T1-S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S03)
 * [T2-S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S04)
 * [T2-S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
-* [T3-S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
-* [T3-S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
-* T3-S8: Procesador NanoRISC-V Monociclo
+* [T3-S6: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
+* [T3-S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
+* [T3-S8: Procesador NanoRISC-V Monociclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
 * T3-S10: Procesador NanoRISC-V Multiciclo
