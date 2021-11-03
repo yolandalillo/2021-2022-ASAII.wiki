@@ -28,7 +28,7 @@ Welcome to the 2021-2022-ASAII wiki!
   * [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/S04)
   * [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/S05)
 * Tema 3: El Procesador
-  * [S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/S06)
-  * [S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/S7b)
-  * S6: Procesador NanoRISC-V Monociclo
-  * S7: Procesador NanoRISC-V Multiciclo
+  * [S6: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/S06)
+  * [S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/S7b)
+  * [S8: Procesador NanoRISC-V Monociclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
+  * S-: Procesador NanoRISC-V Multiciclo
