@@ -14,10 +14,13 @@
 * P5-L12: Memoria dinámica
 
 # Teoría
-* [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S03)
-* [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S04)
-* [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
-* [S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
-* [S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
-* S6: Procesador NanoRISC-V Monociclo
-* S7: Procesador NanoRISC-V Multiciclo
+
+* T1-S1: Introducción a los computadores
+* T1-S2: Computadores y Rendimiento (I)
+* [T1-S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S03)
+* [T2-S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S04)
+* [T2-S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
+* [T3-S6b: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
+* [T3-S7b: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
+* T3-S6: Procesador NanoRISC-V Monociclo
+* T3-S7: Procesador NanoRISC-V Multiciclo
