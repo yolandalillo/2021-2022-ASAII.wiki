@@ -11,7 +11,7 @@ Welcome to the 2021-2022-ASAII wiki!
   * [L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L5)
   * [L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L6)
 * Práctica 3: Bucles y saltos condicionales
-  * L7: Bucles y saltos condicionales
+  * [L7: Bucles y saltos condicionales](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L7)
   * L8: Cadenas II
 * Práctica 4: Subrutinas
   * L9: Subrutinas. Nivel 1
