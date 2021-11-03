@@ -6,7 +6,7 @@
 * [P2-L4: Entrada/salida mapeada](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L4)
 * [P2-L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L5)
 * [P2-L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L6)
-* P3-L7: Bucles y saltos condicionales
+* [P3-L7: Bucles y saltos condicionales](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L7)
 * P3-L8: Cadenas II
 * P4-L9: Subrutinas. Nivel 1
 * P4-L10: Pila. Multinivel
