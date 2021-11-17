@@ -27,3 +27,5 @@
 
 # Examenes
 * [Parcial I: 17/11/2021](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/parcial)
+  * [Teoría]
+  * [Práctica]
