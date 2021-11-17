@@ -26,6 +26,7 @@
 * T3-S10: Procesador NanoRISC-V Multiciclo
 
 # Examenes
+
 * [Parcial I: 17/11/2021](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/parcial)
-  * [Teoría]
-  * [Práctica]
+  * [Teoría](https://github.com/yolandalillo/2021-2022-ASAII/blob/main/parcial/teoria.md)
+  * [Práctica](https://github.com/yolandalillo/2021-2022-ASAII/blob/main/parcial/practica.md)
