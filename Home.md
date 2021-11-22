@@ -12,13 +12,13 @@ Welcome to the 2021-2022-ASAII wiki!
   * [L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L6)
 * Práctica 3: Bucles y saltos condicionales
   * [L7: Bucles y saltos condicionales](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L7)
-  * L8: Cadenas II
+  * [L8: Cadenas II](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L8)
 * Práctica 4: Subrutinas
-  * L9: Subrutinas. Nivel 1
-  * L10: Pila. Multinivel
-  * L11: Recursividad
+  * [L9: Subrutinas. Nivel 1](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L9)
+  * [L10: Pila. Multinivel](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L10)
+  * [L11: Recursividad](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L11)
 * Práctica 5: Memoria dinámica
-  * L12: Memoria dinámica
+  * [L12: Memoria dinámica](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L12)
 # TEORÍA
 * Tema 1: Abstracciones y tecnología
   * S1: Introducción a los computadores
@@ -30,5 +30,6 @@ Welcome to the 2021-2022-ASAII wiki!
 * Tema 3: El Procesador
   * [S6: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/S06)
   * [S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/S7b)
-  * [S8: Procesador NanoRISC-V Monociclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
-  * S-: Procesador NanoRISC-V Multiciclo
+  * [S8: Procesador NanoRISC-V Monociclo (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
+  * [S9: Procesador NanoRISC-V Monociclo (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
+  * [S10: Procesador NanoRISC-V Multiciclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S10)
