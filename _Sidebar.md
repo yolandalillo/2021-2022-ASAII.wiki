@@ -7,11 +7,11 @@
 * [P2-L5: Llamadas al sistema](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L5)
 * [P2-L6: Cadenas de caracteres](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L6)
 * [P3-L7: Bucles y saltos condicionales](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L7)
-* P3-L8: Cadenas II
-* P4-L9: Subrutinas. Nivel 1
-* P4-L10: Pila. Multinivel
-* P4-L11: Recursividad
-* P5-L12: Memoria dinámica
+* [P3-L8: Cadenas II](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L8)
+* [P4-L9: Subrutinas. Nivel 1](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L9)
+* [P4-L10: Pila. Multinivel](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L10)
+* [P4-L11: Recursividad](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L11)
+* [P5-L12: Memoria dinámica](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L12)
 
 # Teoría
 
@@ -22,8 +22,9 @@
 * [T2-S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
 * [T3-S6: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
 * [T3-S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
-* [T3-S8: Procesador NanoRISC-V Monociclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
-* T3-S10: Procesador NanoRISC-V Multiciclo
+* [T3-S8: Procesador NanoRISC-V MonociclO (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
+* [T3-S9: Procesador NanoRISC-V MonociclO (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
+* [T3-S10: Procesador NanoRISC-V Multiciclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S10)
 
 # Examenes
 
