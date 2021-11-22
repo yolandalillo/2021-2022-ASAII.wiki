@@ -22,8 +22,8 @@
 * [T2-S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
 * [T3-S6: Nivel de Electrónica Digital](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S06)
 * [T3-S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
-* [T3-S8: Procesador NanoRISC-V MonociclO (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
-* [T3-S9: Procesador NanoRISC-V MonociclO (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
+* [T3-S8: Procesador NanoRISC-V Monociclo (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
+* [T3-S9: Procesador NanoRISC-V Monociclo (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
 * [T3-S10: Procesador NanoRISC-V Multiciclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S10)
 
 # Examenes
