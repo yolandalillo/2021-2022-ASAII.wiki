@@ -33,3 +33,5 @@ Welcome to the 2021-2022-ASAII wiki!
   * [S8: Procesador NanoRISC-V Monociclo (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
   * S9: Procesador NanoRISC-V Monociclo (II) -> Hacemos ejercicios del procesador 
   * S10: Procesador NanoRISC-V Multiciclo -> No lo vemos
+* Tema 4: Segmentación
+  * [S11 : Segmentación y rendimiento](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S11)
