@@ -32,4 +32,4 @@ Welcome to the 2021-2022-ASAII wiki!
   * [S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/S7b)
   * [S8: Procesador NanoRISC-V Monociclo (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
   * [S9: Procesador NanoRISC-V Monociclo (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
-  * [S10: Procesador NanoRISC-V Multiciclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S10)
+  * S10: Procesador NanoRISC-V Multiciclo -> No lo vemos
