@@ -24,7 +24,7 @@
 * [T3-S7: El computador NanoRisc-V](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S7b)
 * [T3-S8: Procesador NanoRISC-V Monociclo (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
 * [T3-S9: Procesador NanoRISC-V Monociclo (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
-* [T3-S10: Procesador NanoRISC-V Multiciclo](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S10)
+* T3-S10: Procesador NanoRISC-V Multiciclo -> No lo vemos
 
 # Examenes
 
