@@ -10,8 +10,7 @@
 * [P3-L8: Cadenas II](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L8)
 * [P4-L9: Subrutinas. Nivel 1](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L9)
 * [P4-L10: Pila. Multinivel](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L10)
-* [P4-L11: Recursividad](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L11)
-* [P5-L12: Memoria dinámica](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L12)
+* P4-L11: Recursividad -> No entra
 
 # Teoría
 
