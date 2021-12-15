@@ -21,8 +21,8 @@ Welcome to the 2021-2022-ASAII wiki!
   * [L12: Memoria dinámica](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L12)
 # TEORÍA
 * Tema 1: Abstracciones y tecnología
-  * S1: Introducción a los computadores
-  * S2: Computadores y Rendimiento (I)
+  * [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01) -> Solo teoría 
+  * [S2: Computadores y Rendimiento (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S2:-Computadores-y-Rendimiento-(I)) -> Solo teoría
   * [S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/S03)
 * Tema 2: Diseño de un repertorio de instrucciones
   * [S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/S04)
@@ -34,5 +34,5 @@ Welcome to the 2021-2022-ASAII wiki!
   * S9: Procesador NanoRISC-V Monociclo (II) -> Hacemos ejercicios del procesador 
   * S10: Procesador NanoRISC-V Multiciclo -> No lo vemos
 * Tema 4: Segmentación
-  * S11 : Segmentación y rendimiento -> Solo teoría
-  * S12: NanoRISC-V y segmentado -> Solo teoría
+  * [S11 : Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11) -> Solo teoría
+  * [S12: NanoRISC-V y segmentado](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S12) -> Solo teoría
