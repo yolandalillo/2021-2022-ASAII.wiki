@@ -16,9 +16,8 @@ Welcome to the 2021-2022-ASAII wiki!
 * Práctica 4: Subrutinas
   * [L9: Subrutinas. Nivel 1](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L9)
   * [L10: Pila. Multinivel](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L10)
-  * [L11: Recursividad](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L11)
-* Práctica 5: Memoria dinámica
-  * [L12: Memoria dinámica](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/L12)
+  * L11: Recursividad -> No lo vemos
+
 # TEORÍA
 * Tema 1: Abstracciones y tecnología
   * [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01) -> Solo teoría 
