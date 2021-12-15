@@ -15,8 +15,8 @@
 
 # Teoría
 
-* T1-S1: Introducción a los computadores
-* T1-S2: Computadores y Rendimiento (I)
+* [T1-S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)
+* [T1-S2: Computadores y Rendimiento (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S2:-Computadores-y-Rendimiento-(I))
 * [T1-S3: Computadores y Rendimiento (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S03)
 * [T2-S4: ISA. Repertorios CISC Y RISC](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S04)
 * [T2-S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S05)
@@ -25,8 +25,8 @@
 * [T3-S8: Procesador NanoRISC-V Monociclo (I)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S8)
 * [T3-S9: Procesador NanoRISC-V Monociclo (II)](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/S9)
 * T3-S10: Procesador NanoRISC-V Multiciclo -> No lo vemos
-* T4-S11: Segmentación y rendimiento
-* T4-S12: NanoRISC-V y segmentado
+* [T4-S11: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)
+* [T4-S12: NanoRISC-V y segmentado](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S12)
 
 # Examenes
 
