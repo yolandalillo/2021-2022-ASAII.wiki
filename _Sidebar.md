@@ -34,7 +34,8 @@
   * [Práctica](https://github.com/yolandalillo/2021-2022-ASAII/blob/main/parcial/practica.md)
 
 # Ejercicios de examen
-* [GISAM 21-01-2021]
+* GISAM 21-01-2021
   * [Laboratorio](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/GISAM%2021-01-2021)
   * [Teoría](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/GISAM%2021-01-2021/Examen%20teor%C3%ADa)
-* [GISAM 11-12-2019](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/GISAM%2011-12-2019)
+* GISAM 11-12-2019
+  * [Laboratorio](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/GISAM%2011-12-2019)
