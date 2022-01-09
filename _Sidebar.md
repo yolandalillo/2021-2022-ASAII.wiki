@@ -41,6 +41,8 @@
   * [Laboratorio](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/GISAM%2011-12-2019)
 * GISAM 03-07-2020 
   * [Laboratorio](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/GISAM%2003-07-2020)
+* SIMULACRO DE EXAMEN
+  * [Laboratorio](https://github.com/yolandalillo/2021-2022-ASAII/tree/main/Ejercicios%20de%20examen/Simulacro%20examen)
 
 # Wikis importantes
  * [Wiki Obijuan laboratorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
